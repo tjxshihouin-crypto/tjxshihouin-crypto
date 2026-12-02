@@ -66,11 +66,5 @@
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=tjxshihouin-crypto&show_icons=true&theme=default&title_color=5b6573&icon_color=5b6573&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
 </p>
 
-### Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=tjxshihouin-crypto&bg_color=00000000&color=5b6573&line=5b6573&point=1f2328&area=true&hide_border=true" alt="activity graph" />
-</p>
-
 ---
 <p align="center"><I>🫶🏾 From <a href="https://github.com/tjxshihouin-crypto">tjxshihouin-crypto</a></i></p>
